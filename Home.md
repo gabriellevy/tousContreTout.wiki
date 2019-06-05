@@ -1,4 +1,5 @@
-Jeu où on peut sélectionner n'importe quel personnage et l'envoyer dans n'importe qu'el univers aux règles relativement proches.
+Jeu où on peut sélectionner n'importe quel personnage et l'envoyer dans n'importe quel univers aux règles relativement proches.
+On va partir du principe qu'il s'agit de rêves où se combinent différents univers dans l'esprit du rêveur.
 
 [Phase de sélection](Phase-de-sélection)
 
