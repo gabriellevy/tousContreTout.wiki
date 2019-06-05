@@ -5,6 +5,8 @@ On va partir du principe qu'il s'agit de rêves où se combinent différents uni
 
 Système de base
 
+[Caractéristiques de personnages](Caractéristiques-de-personnages)
+
 Personnages
 
 Aventures
