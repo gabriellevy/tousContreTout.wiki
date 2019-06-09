@@ -18,7 +18,7 @@ Toutes les caractérisiques vont de 0 à 6 avec des dépassements pour les être
 
 10 : dieu, héros surnaturel
 
-[Dextérité](Habileté)
+[Dextérité](Dextérité)
 
 [Puissance](Puissance)
 
