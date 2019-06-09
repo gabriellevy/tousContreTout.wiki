@@ -7,6 +7,6 @@ Système de base
 
 [Caractéristiques de personnages](Caractéristiques-de-personnages)
 
-Personnages
+[Exemples de Personnages](Personnages)
 
 Aventures
