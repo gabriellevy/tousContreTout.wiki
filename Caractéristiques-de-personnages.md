@@ -1,5 +1,7 @@
 Toutes les caractérisiques vont de 0 à 6 avec des dépassements pour les êtres vraiment extrêmes mais le moins possible.
 
+[Habileté](Habileté)
+
 ## Habileté/dextérité :
 habileté manuelle
 
