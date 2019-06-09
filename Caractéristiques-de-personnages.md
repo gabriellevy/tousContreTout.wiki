@@ -10,13 +10,8 @@ Toutes les caractérisiques vont de 0 à 6 avec des dépassements pour les être
 
 [Intelligence](Intelligence)
 
+[Sociabilité](Sociabilité)
 
-## Sociabilité
-
-### Compétences associées
-Empathie
-Discours
-Sens du commandement
 
 ## Volonté
 
