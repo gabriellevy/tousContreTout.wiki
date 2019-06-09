@@ -8,12 +8,8 @@ Toutes les caractérisiques vont de 0 à 6 avec des dépassements pour les être
 
 [Beauté](Beauté)
 
+[Intelligence](Intelligence)
 
-## Intelligence
-
-### Compétences associées
-Détective
-Informatique
 
 ## Sociabilité
 
