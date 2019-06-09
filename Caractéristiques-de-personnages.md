@@ -12,10 +12,8 @@ Toutes les caractérisiques vont de 0 à 6 avec des dépassements pour les être
 
 [Sociabilité](Sociabilité)
 
+[Volonté](Volonté)
 
-## Volonté
-
-### Compétences associées : 
 
 
 ---------------------------------------------------
