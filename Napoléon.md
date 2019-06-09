@@ -7,6 +7,9 @@
 ### Beauté : 3
 
 ### Intelligence : 5
+* Stratégie/6
+* Tactique/6
+* Politique/6
 
 ### Sociabilité : 6
 * Discours/6
