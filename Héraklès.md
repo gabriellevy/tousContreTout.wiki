@@ -25,5 +25,3 @@
 * Mythologie
 
 ## Actions spéciales
-* Grappin
-* Batarang
