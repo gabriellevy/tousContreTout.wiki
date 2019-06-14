@@ -21,5 +21,5 @@ négocier
 * première action
 
 ### Bonus de réussite
-finir avec plus d'argent que Spike
-Éviter la mort de Katerina et Asimov
+* finir avec plus d'argent que Spike
+* Éviter la mort de Katerina et Asimov
