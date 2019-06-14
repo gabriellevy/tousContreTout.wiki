@@ -4,3 +4,4 @@
 * [Napoléon](Napoléon)
 * [Jésus](Jésus)
 * [Marvin](Marvin) (pas ajouté)
+* [Spike Spiegel](Spike-Spigel) (pas ajouté)
