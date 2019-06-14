@@ -18,7 +18,12 @@ refuser => fin de mission
 accepter
 négocier
 
-* première action
+* première action d'enquête : 
+tournée suspects vendeurs de drogues (bar etc),
+aller voir le vieux sage amérindien
+
+* d'une manière ou d'une autre on finit par les croiser dans le nord ?
+
 
 ### Bonus de réussite
 * finir avec plus d'argent que Spike
